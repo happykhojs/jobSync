@@ -4464,6 +4464,76 @@
       "addedOn": "2026-11-21",
       "employeesApprox": 12,
       "indiaOpenings": 0
+    },
+    {
+      "provider": "greenhouse",
+      "board": "imc",
+      "companyName": "IMC Trading",
+      "website": "https://www.imc.com",
+      "sector": "Banking & Financial Services",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 15,
+      "addedOn": "2026-12-05"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "aqr",
+      "companyName": "AQR Capital Management",
+      "website": "https://www.aqr.com",
+      "sector": "Banking & Financial Services",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 10,
+      "addedOn": "2026-12-05"
+    },
+    {
+      "provider": "lever",
+      "board": "outreach",
+      "companyName": "Outreach",
+      "website": "https://www.outreach.io",
+      "sector": "IT & Software",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 9,
+      "addedOn": "2026-12-05"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "yipitdata",
+      "companyName": "YipitData",
+      "website": "https://www.yipitdata.com",
+      "sector": "IT & Software",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 8,
+      "addedOn": "2026-12-05"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "saucelabs",
+      "companyName": "Sauce Labs",
+      "website": "https://saucelabs.com",
+      "sector": "IT & Software",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 9,
+      "addedOn": "2026-12-05"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "jumio",
+      "companyName": "Jumio",
+      "website": "https://www.jumio.com",
+      "sector": "IT & Software",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 4,
+      "addedOn": "2026-12-05"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "jumptrading",
+      "companyName": "Jump Trading",
+      "website": "https://www.jumptrading.com",
+      "sector": "Banking & Financial Services",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 3,
+      "addedOn": "2026-12-05"
     }
   ]
 }
