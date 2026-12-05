@@ -188,9 +188,14 @@ def login():
         return error("Complete the Cloudflare check before logging in.", 401)
     try:
         client.login(email, password, turnstile_token=token)
-        me = client.me()
     except AuthError as exc:
         return error(str(exc), 401)
+    try:
+        me = client.me()
+    except Exception as exc:
+        # Credentials were accepted and tokens are stored; a failing /me must not turn that into a login error.
+        print(f"/api/auth/me failed after login for {email}: {exc}", flush=True)
+        me = {}
     # Any WorkOwon account can sign in (search, review, posts). Posting external jobs still needs ADMIN.
     return jsonify({"loggedIn": True, "email": email, "roles": me.get("roles", [])})
 

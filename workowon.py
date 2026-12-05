@@ -20,6 +20,7 @@ BASE_URL = "https://api.workowon.com"
 SESSION_FILE = Path(__file__).resolve().parent / ".session.json"
 TIMEOUT = 30
 REFRESH_MARGIN_SECONDS = 60
+LOGIN_ATTEMPTS = 3
 
 
 class AuthError(Exception):
@@ -143,13 +144,31 @@ class WorkowonClient:
         token = (turnstile_token or "").strip()
         if token:
             headers["X-Turnstile-Token"] = token
-        response = requests.post(
-            f"{BASE_URL}/api/auth/login",
-            json={"email": email, "password": password},
-            headers=headers,
-            timeout=TIMEOUT,
-        )
+        # The auth service answers a transient hiccup (DB pool, cold start) with a generic HTTP 5xx
+        # "Something went wrong"; a short retry clears it. Wrong passwords (4xx) are never retried.
+        response = None
+        for attempt in range(LOGIN_ATTEMPTS):
+            try:
+                response = requests.post(
+                    f"{BASE_URL}/api/auth/login",
+                    json={"email": email, "password": password},
+                    headers=headers,
+                    timeout=TIMEOUT,
+                )
+            except requests.RequestException as exc:
+                if attempt == LOGIN_ATTEMPTS - 1:
+                    raise AuthError(f"Couldn't reach WorkOwon ({exc.__class__.__name__}). Please try again.") from exc
+            else:
+                if response.status_code < 500:
+                    break
+            if attempt < LOGIN_ATTEMPTS - 1:
+                time.sleep(1.5 * (attempt + 1))
         if not response.ok:
+            if response.status_code >= 500:
+                raise AuthError(
+                    f"WorkOwon's login service is having trouble (HTTP {response.status_code}). "
+                    "Wait a minute and try again; if it keeps failing, the backend auth service needs a look."
+                )
             raise AuthError(_error_message(response))
         with self._lock:
             self.email = email
