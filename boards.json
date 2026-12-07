@@ -4534,6 +4534,106 @@
       "companyType": "Multinational (MNC)",
       "indiaOpenings": 3,
       "addedOn": "2026-12-05"
+    },
+    {
+      "provider": "lever",
+      "board": "jumpcloud",
+      "companyName": "JumpCloud",
+      "website": "https://jumpcloud.com",
+      "sector": "IT & Software",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 20,
+      "addedOn": "2026-12-07"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "clearwater",
+      "companyName": "Clearwater Analytics",
+      "website": "https://clearwateranalytics.com",
+      "sector": "IT & Software",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 11,
+      "addedOn": "2026-12-07"
+    },
+    {
+      "provider": "ashby",
+      "board": "kong",
+      "companyName": "Kong",
+      "website": "https://konghq.com",
+      "sector": "IT & Software",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 10,
+      "addedOn": "2026-12-07"
+    },
+    {
+      "provider": "ashby",
+      "board": "cerebras",
+      "companyName": "Cerebras",
+      "website": "https://www.cerebras.ai",
+      "sector": "Electronics & Semiconductors",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 5,
+      "addedOn": "2026-12-07"
+    },
+    {
+      "provider": "workable",
+      "board": "tiger-analytics",
+      "companyName": "Tiger Analytics",
+      "website": "https://www.tigeranalytics.com",
+      "sector": "IT & Software",
+      "companyType": "Indian Company",
+      "indiaOpenings": 3,
+      "addedOn": "2026-12-07"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "sezzle",
+      "companyName": "Sezzle",
+      "website": "https://sezzle.com",
+      "sector": "Fintech",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 3,
+      "addedOn": "2026-12-07"
+    },
+    {
+      "provider": "lever",
+      "board": "crypto",
+      "companyName": "Crypto.com",
+      "website": "https://crypto.com",
+      "sector": "Fintech",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 2,
+      "addedOn": "2026-12-07"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "skillsoft",
+      "companyName": "Skillsoft",
+      "website": "https://www.skillsoft.com",
+      "sector": "Education & HR Tech",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 2,
+      "addedOn": "2026-12-07"
+    },
+    {
+      "provider": "ashby",
+      "board": "deepgram",
+      "companyName": "Deepgram",
+      "website": "https://deepgram.com",
+      "sector": "IT & Software",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 1,
+      "addedOn": "2026-12-07"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "moloco",
+      "companyName": "Moloco",
+      "website": "https://www.moloco.com",
+      "sector": "Media & Advertising",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 1,
+      "addedOn": "2026-12-07"
     }
   ]
 }
