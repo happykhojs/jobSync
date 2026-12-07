@@ -304,7 +304,9 @@ def search(
             (not sectors or b.get("sector") in sectors)
             and (not types or b.get("companyType") in types)
             and (not use_company_picks or not wanted_companies or b["companyName"] in wanted_companies)
-            and (not sources or SOURCES[bool(b.get("platform"))] in sources)
+            # Job platforms (e.g. Himalayas) link to a third-party board, not the company's own
+            # career page, so they are only searched when "Job platforms" is picked explicitly.
+            and SOURCES[bool(b.get("platform"))] in (sources or {SOURCES[0]})
             and (not sizes or company_size(b) in sizes)
             and (not new_only or is_new_company(b))
             and (not startups_only or is_startup(b))
