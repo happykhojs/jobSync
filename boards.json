@@ -4754,6 +4754,26 @@
       "companyType": "Multinational (MNC)",
       "indiaOpenings": 1,
       "addedOn": "2026-12-08"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "dscout",
+      "companyName": "dscout",
+      "website": "https://dscout.com",
+      "sector": "IT & Software",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 2,
+      "addedOn": "2026-12-08"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "brandfolder",
+      "companyName": "Brandfolder",
+      "website": "https://brandfolder.com",
+      "sector": "Media & Advertising",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 2,
+      "addedOn": "2026-12-08"
     }
   ]
 }

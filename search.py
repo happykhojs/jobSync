@@ -202,11 +202,14 @@ def options(catalog: list[dict]) -> dict:
 # Shown in the keyword box before the admin types, and mixed into suggestions.
 POPULAR_ROLES = [
     "Software Engineer", "Data Analyst", "Data Scientist", "Product Manager", "Business Analyst",
+    "UI/UX Designer", "Product Designer", "UX Designer", "UI Designer", "Graphic Designer",
+    "Visual Designer", "Interaction Designer", "Motion Designer", "Design System Designer",
+    "UX Researcher", "Design Lead",
     "Sales Executive", "Account Executive", "Customer Success", "HR", "Recruiter", "Marketing",
     "Digital Marketing", "Finance", "Accountant", "Operations", "Supply Chain", "Project Manager",
-    "UI/UX Designer", "DevOps Engineer", "Cloud Engineer", "QA Engineer", "Frontend Developer",
+    "DevOps Engineer", "Cloud Engineer", "QA Engineer", "Frontend Developer",
     "Backend Developer", "Full Stack Developer", "Machine Learning Engineer", "Cybersecurity",
-    "Customer Support", "Content Writer", "Graphic Designer", "Mechanical Engineer", "Electrical Engineer",
+    "Customer Support", "Content Writer", "Mechanical Engineer", "Electrical Engineer",
     "Civil Engineer", "Pharmacist", "Clinical Research", "Medical Representative", "Legal", "Consultant",
     "Intern", "Graduate Trainee", "Teacher",
 ]
