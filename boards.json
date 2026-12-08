@@ -4724,6 +4724,36 @@
       "companyType": "Multinational (MNC)",
       "indiaOpenings": 1,
       "addedOn": "2026-12-08"
+    },
+    {
+      "provider": "workday",
+      "board": "mars/wd3/External",
+      "companyName": "Mars",
+      "website": "https://www.mars.com",
+      "sector": "FMCG & Consumer Goods",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 32,
+      "addedOn": "2026-12-08"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "showpad",
+      "companyName": "Showpad",
+      "website": "https://www.showpad.com",
+      "sector": "IT & Software",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 7,
+      "addedOn": "2026-12-08"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "labelbox",
+      "companyName": "Labelbox",
+      "website": "https://labelbox.com",
+      "sector": "IT & Software",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 1,
+      "addedOn": "2026-12-08"
     }
   ]
 }
