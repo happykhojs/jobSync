@@ -4634,6 +4634,96 @@
       "companyType": "Multinational (MNC)",
       "indiaOpenings": 1,
       "addedOn": "2026-12-07"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "sahajsoftware",
+      "companyName": "Sahaj Software",
+      "website": "https://www.sahaj.ai",
+      "sector": "IT & Software",
+      "companyType": "Indian Company",
+      "indiaOpenings": 13,
+      "addedOn": "2026-12-08"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "bitgo",
+      "companyName": "BitGo",
+      "website": "https://www.bitgo.com",
+      "sector": "Fintech",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 11,
+      "addedOn": "2026-12-08"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "togetherai",
+      "companyName": "Together AI",
+      "website": "https://www.together.ai",
+      "sector": "IT & Software",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 7,
+      "addedOn": "2026-12-08"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "backblaze",
+      "companyName": "Backblaze",
+      "website": "https://www.backblaze.com",
+      "sector": "IT & Software",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 2,
+      "addedOn": "2026-12-08"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "karat",
+      "companyName": "Karat",
+      "website": "https://karat.com",
+      "sector": "Education & HR Tech",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 2,
+      "addedOn": "2026-12-08"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "anydesk",
+      "companyName": "AnyDesk",
+      "website": "https://anydesk.com",
+      "sector": "IT & Software",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 2,
+      "addedOn": "2026-12-08"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "binance",
+      "companyName": "Binance",
+      "website": "https://www.binance.com",
+      "sector": "Fintech",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 2,
+      "addedOn": "2026-12-08"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "blueshift",
+      "companyName": "Blueshift",
+      "website": "https://blueshift.com",
+      "sector": "Media & Advertising",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 1,
+      "addedOn": "2026-12-08"
+    },
+    {
+      "provider": "greenhouse",
+      "board": "orcasecurity",
+      "companyName": "Orca Security",
+      "website": "https://orca.security",
+      "sector": "IT & Software",
+      "companyType": "Multinational (MNC)",
+      "indiaOpenings": 1,
+      "addedOn": "2026-12-08"
     }
   ]
 }
