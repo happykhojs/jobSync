@@ -1072,9 +1072,8 @@ $("superFunBtn").onclick = () => {
   const on = SuperFun.toggle();
   renderFunBtn(); toast(on ? "🚀 SUPER FUN: anything can happen now. You're the 🦖 at the bottom (press ? for controls)" : "Super Fun off. The disco ball rests 🪩");
 };
-// Super Fun is switched off for now; set this to true to bring it back. Fun Zone is on.
 const FUN_ZONE_ENABLED = true;
-const SUPER_FUN_ENABLED = false;
+const SUPER_FUN_ENABLED = true;
 if (FUN_ZONE_ENABLED) window.Fun?.init();
 else {
   window.Fun?.stop();
